@@ -1,0 +1,6 @@
+{
+  "oauthAppClientId": "flask-app",
+  "oauthAppClientSecret": "LRp0b8oAtz9bREmT6fRx7XRoM7LuUbis",
+  "oauthProviderDiscoveryUrl": "http://0.0.0.0:8080/realms/Learning/.well-known/openid-configuration",
+  "flaskSecret": "mySecret"
+}
